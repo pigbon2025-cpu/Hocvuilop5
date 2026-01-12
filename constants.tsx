@@ -35,7 +35,7 @@ export const SUBJECTS: SubjectDetail[] = [
       { id: 'm20', category: 'Chủ đề 4: Các phép tính với số thập phân', title: 'Bài 20. Phép trừ số thập phân', description: 'Thực hiện phép trừ số thập phân chính xác.' },
       { id: 'm21', category: 'Chủ đề 4: Các phép tính với số thập phân', title: 'Bài 21. Phép nhân số thập phân', description: 'Nhân số thập phân với số tự nhiên và số thập phân.' },
       { id: 'm22', category: 'Chủ đề 4: Các phép tính với số thập phân', title: 'Bài 22. Phép chia số thập phân', description: 'Chia số thập phân cho số tự nhiên và số thập phân.' },
-      { id: 'm23', category: 'Chủ đề 4: Các phép tính with số thập phân', title: 'Bài 23. Nhân, chia nhẩm với 10, 100, 0.1, 0.01...', description: 'Mẹo tính nhanh bằng cách dịch chuyển dấu phẩy.' },
+      { id: 'm23', category: 'Chủ đề 4: Các phép tính với số thập phân', title: 'Bài 23. Nhân, chia nhẩm với 10, 100, 0.1, 0.01...', description: 'Mẹo tính nhanh bằng cách dịch chuyển dấu phẩy.' },
       { id: 'm24', category: 'Chủ đề 4: Các phép tính với số thập phân', title: 'Bài 24. Luyện tập chung', description: 'Ôn tập 4 phép tính với số thập phân.' },
       // Chủ đề 5
       { id: 'm25', category: 'Chủ đề 5: Hình phẳng, chu vi và diện tích', title: 'Bài 25. Hình tam giác. Diện tích hình tam giác', description: 'Cấu tạo tam giác và công thức tính diện tích.' },
